@@ -1,0 +1,2 @@
+Toyota Camry, Cars available: 6, Price: 45
+Hyundai Elantra, Cars available: 10, Price: 35
